@@ -2,8 +2,8 @@
 
 ***
 
-void Main()
-{
-}
+    void Main()
+    {
+    }
 
 ***
